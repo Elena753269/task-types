@@ -4,7 +4,13 @@
 - age - число
 - gender - 'male' или 'female'
  */
-export function getPersons();
+type TGetPerson = {
+    name: string;
+    age: number;
+    gender: 'male' | 'female';
+};
+
+export function getPersons(): TGetPerson[];
 
 /*
 Типизируйте функцию personToString, возвращающую строку и принимающую объект одного из следующих форматов:
@@ -18,4 +24,11 @@ export function getPersons();
    - gender - 'male' или 'female'
    - company- строка
  */
-export function personToString(person);
+type TPerson = {
+    name: string;
+    age: number;
+    gender: 'male' | 'female';
+    company?: string;
+};
+
+export function personToString(person: TPerson): string;
